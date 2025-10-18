@@ -80,14 +80,14 @@ section p {
 }
 
 /* Formação e Projetos */
-.formacao-lista, .projetos-lista {
+.formacao-lista, .portfolio-lista {
     list-style: none;
     max-width: 650px;
     margin: 0 auto;
     padding-left: 0;
 }
 
-.formacao-lista li, .projetos-lista li {
+.formacao-lista li, .portfolio-lista li {
     margin-bottom: 15px;
     font-size: 1rem;
     padding: 12px 16px;
@@ -97,18 +97,18 @@ section p {
     transition: 0.3s;
 }
 
-.formacao-lista li:hover, .projetos-lista li:hover {
+.formacao-lista li:hover, .portfolio-lista li:hover {
     transform: translateY(-2px);
     box-shadow: 0 6px 12px rgba(0,0,0,0.1);
 }
 
-.projetos-lista li a {
+.portfolio-lista li a {
     text-decoration: none;
     color: #4b0082;
     font-weight: 500;
 }
 
-.projetos-lista li a:hover {
+.portfolio-lista li a:hover {
     text-decoration: underline;
     color: #6a0dad;
 }
